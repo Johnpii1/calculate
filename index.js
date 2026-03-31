@@ -28,6 +28,9 @@ else if (op === "/"){
     answer = nub1 / nub2;
 }
 
+
+
 result.textContent = answer;
+result.style.color = "white";
 });
 
